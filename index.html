@@ -3,91 +3,188 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GourmetSpot - 지역별 맛집 검색</title>
-    <!-- 폰트 및 아이콘 -->
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- 커스텀 스타일 -->
+    <title>동양미래대학교 반도체 부트캠프</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Header -->
-    <header id="navbar">
-        <div class="container header-inner">
-            <a href="#" class="logo">
-                <i class="fas fa-utensils"></i> GourmetSpot
-            </a>
-            <nav>
-                <a href="#" class="active">홈</a>
-                <a href="#">탐색</a>
-                <a href="#">베스트 맛집</a>
-            </nav>
-            <button class="menu-btn"><i class="fas fa-bars"></i></button>
-        </div>
-    </header>
 
-    <!-- Hero Section with Search -->
-    <section class="hero">
-        <div class="hero-bg"></div>
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <h1 class="fade-in-up">숨겨진 나만의 맛집을 찾아보세요</h1>
-            <p class="fade-in-up delay-1">발길이 머무는 어느 곳이든, 검증된 미식의 경험과 품격 있는 식탁을 제안합니다.</p>
-            
-            <div class="search-box fade-in-up delay-2">
-                <i class="fas fa-search search-icon"></i>
-                <input type="text" id="search-input" placeholder="검색어를 자유롭게 입력해 보세요 (예: 애월읍, 스타벅스, 고척돔 냉면)" autocomplete="off">
-                <button id="search-btn">검색</button>
+<header>
+    <nav class="container">
+        <div class="logo">DONGYANG MIRAE <span style="font-weight:400">BOOTCAMP</span></div>
+        <ul class="nav-links" style="list-style: none;">
+            <li><a href="#roadmap">부트캠프 소개</a></li>
+            <li><a href="#curriculum">교육과정</a></li>
+            <li><a href="#equipment">시설/장비</a></li>
+            <li><a href="#community">공지사항</a></li>
+        </ul>
+        <div class="header-right">
+            <div class="sns-banner">
+                <span class="sns-title">DMU SNS</span>
+                <a href="https://www.youtube.com/@dmu.official" target="_blank" class="sns-link"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://www.instagram.com/dmu.official" target="_blank" class="sns-link"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://blog.naver.com/dongyangmirae" target="_blank" class="sns-link"><i class="fa-solid fa-blog"></i></a>
             </div>
-            <div class="popular-tags fade-in-up delay-3">
-                <span>추천 검색어:</span>
-                <span class="tag" data-search="고척돔 냉면">고척돔 냉면</span>
-                <span class="tag" data-search="스타벅스">스타벅스</span>
-                <span class="tag" data-search="청라">인천 청라</span>
-                <span class="tag" data-search="해운대 수제버거">해운대 수제버거</span>
+            <a href="https://bootcamp.dongyang.ac.kr/member/login.do" class="btn btn-primary login-btn">로그인</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="container hero-container" style="justify-content: center; text-align: center; position: relative; z-index: 5;">
+        <div class="hero-content" style="width: 100%;">
+            <h2 class="hero-subtitle">DONGYANG MIRAE BOOTCAMP</h2>
+            <h1 class="hero-main-title">동양미래대학교<br>반도체 부트캠프</h1>
+            <p class="hero-desc">미래를 밝히는 반도체 핵심 인재 양성의 요람, 동양미래대학교에서 시작하세요.</p>
+            <a href="https://bootcamp.dongyang.ac.kr/curriculum/registration.do" target="_blank" class="btn hero-btn">신청 하러가기 →</a>
+        </div>
+    </div>
+    <!-- Decorative CSS Shapes -->
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+</section>
+
+<section class="community" id="community">
+    <div class="container">
+        <h2>커뮤니티</h2>
+        <div class="community-grid">
+            <div class="com-box">
+                <div class="box-header">
+                    <h3>갤러리</h3>
+                    <a href="https://bootcamp.dongyang.ac.kr/community/galleryList.do" class="btn-plus" style="text-decoration:none;">+</a>
+                </div>
+                <div style="padding: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <img src="lab.png" alt="동양미래 반도체 실습실" style="width:100%; height:130px; object-fit:cover; border-radius:8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: transform 0.3s; cursor: pointer;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                    <img src="pcb.png" alt="반도체 실습 과정" style="width:100%; height:130px; object-fit:cover; border-radius:8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: transform 0.3s; cursor: pointer;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                </div>
+            </div>
+            <div class="com-box">
+                <div class="box-header">
+                    <h3>공지사항</h3>
+                    <a href="https://bootcamp.dongyang.ac.kr/community/noticeList.do" class="btn-plus" style="text-decoration:none;">+</a>
+                </div>
+                <div class="board-table-container">
+                    <table class="board-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 15%;">번호</th>
+                                <th style="width: 60%;">제목</th>
+                                <th style="width: 25%;">작성일</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span style="background:#ffb800; color:#1e4f9b; padding:2px 8px; border-radius:4px; font-size:0.8rem; font-weight:700;">공지</span></td>
+                                <td class="text-left"><a href="#">2026 하반기 오리엔테이션 안내</a></td>
+                                <td class="tbl-date">2026.06.15</td>
+                            </tr>
+                            <tr>
+                                <td>32</td>
+                                <td class="text-left"><a href="#">동양미래대 반도체 교육과정 우수사례 선정</a></td>
+                                <td class="tbl-date">2026.06.10</td>
+                            </tr>
+                            <tr>
+                                <td>31</td>
+                                <td class="text-left"><a href="#">방학 중 전용 실습실 개방 시간 변경</a></td>
+                                <td class="tbl-date">2026.06.01</td>
+                            </tr>
+                            <tr>
+                                <td>30</td>
+                                <td class="text-left"><a href="#">2026학년도 상반기 교육생 모집 요강</a></td>
+                                <td class="tbl-date">2026.05.20</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Results Section -->
-    <section class="results-section container">
-        <!-- Category Filters -->
-        <div class="category-filters fade-in-up">
-            <button class="filter-btn active" data-type="all">전체보기</button>
-            <button class="filter-btn" data-type="한식">한식</button>
-            <button class="filter-btn" data-type="분식">분식</button>
-            <button class="filter-btn" data-type="중식">중식</button>
-            <button class="filter-btn" data-type="일식">일식</button>
-            <button class="filter-btn" data-type="양식">양식</button>
-            <button class="filter-btn" data-type="기타">기타 세계요리</button>
+<section class="curriculum" id="curriculum">
+    <div class="container">
+        <h2 class="section-title">교육과정</h2>
+        <div class="curriculum-grid">
+            <div class="course-card card-micro">
+                <h4>마이크로디그리<br>과정</h4>
+                <p>마이크로디그리과정 안내입니다.</p>
+                <a href="https://bootcamp.dongyang.ac.kr/curriculum/info.do" class="btn-detail">자세히 보기 +</a>
+            </div>
+            <div class="course-card card-immersive">
+                <h4>몰입형<br>교육과정</h4>
+                <p>몰입형 교육과정 안내입니다.</p>
+                <a href="https://bootcamp.dongyang.ac.kr/curriculum/info.do" class="btn-detail">자세히 보기 +</a>
+            </div>
+            <div class="course-card card-etc">
+                <h4>기타<br>교육과정</h4>
+                <p>기타 교육과정 안내입니다.</p>
+                <a href="https://bootcamp.dongyang.ac.kr/curriculum/info.do" class="btn-detail">자세히 보기 +</a>
+            </div>
         </div>
+    </div>
+</section>
 
-        <div class="results-header">
-            <h2 id="results-title">추천 맛집</h2>
-            <p id="results-count">전체 <span class="highlight">6</span>개의 결과가 있습니다.</p>
+<section class="schedule" id="equipment">
+    <div class="container">
+        <h2 class="section-title">부트일정</h2>
+        <div class="schedule-grid">
+            <div class="sched-item">
+                <span class="sched-tag">D+17 06.01</span>
+                <h5>캡스톤디자인 경진대회 시상식</h5>
+            </div>
+            <div class="sched-item">
+                <span class="sched-tag">D+35 05.14</span>
+                <h5>램리서치코리아 반도체 직무 특강</h5>
+            </div>
+            <div class="sched-item">
+                <span class="sched-tag">D+105 03.05</span>
+                <h5>2026년 1학기 마이크로디그리 접수</h5>
+            </div>
+            <div class="sched-item">
+                <span class="sched-tag">D+150 01.19</span>
+                <h5>[몰입형] PLC실무 직전 캠프</h5>
+            </div>
         </div>
+    </div>
+</section>
 
-        <!-- Grid Container for Restaurant Cards -->
-        <div id="results-grid" class="grid">
-            <!-- JavaScript will inject cards here -->
+<section class="roadmap" id="roadmap">
+    <div class="container">
+        <h2 class="section-title">참가 프로세스</h2>
+        <div class="roadmap-steps">
+            <div class="step">
+                <div class="step-num">01</div>
+                <h4 style="margin-bottom:10px">모집공고 확인</h4>
+                <p style="color:var(--text-muted); font-size:0.9rem">홈페이지 교육과정 신청 페이지에서 공고 확인</p>
+            </div>
+            <div class="step">
+                <div class="step-num">02</div>
+                <h4 style="margin-bottom:10px">온라인 신청</h4>
+                <p style="color:var(--text-muted); font-size:0.9rem">원하는 과정을 선택하여 신청서 작성 및 제출</p>
+            </div>
+            <div class="step">
+                <div class="step-num">03</div>
+                <h4 style="margin-bottom:10px">교육 진행</h4>
+                <p style="color:var(--text-muted); font-size:0.9rem">이론 및 실무 프로젝트 중심의 집중 교육 이수</p>
+            </div>
+            <div class="step">
+                <div class="step-num">04</div>
+                <h4 style="margin-bottom:10px">취업 연계</h4>
+                <p style="color:var(--text-muted); font-size:0.9rem">수료 후 협약 기업 면접 및 현장 실습 기회 제공</p>
+            </div>
         </div>
+    </div>
+</section>
 
-        <!-- Empty State (Hidden initially) -->
-        <div id="empty-state" class="empty-state hidden">
-            <i class="far fa-sad-tear"></i>
-            <h3>검색 결과가 없습니다.</h3>
-            <p>다른 지역이나 지역명을 정확히 입력해 보세요.</p>
-        </div>
-    </section>
+<footer>
+    <div class="container">
+        <div style="font-weight:900; color:#fff; font-size:1.2rem; margin-bottom:20px">DONGYANG MIRAE BOOTCAMP</div>
+        <p>서울특별시 구로구 경인로 445 동양미래대학교 반도체부트캠프사업단</p>
+        <p>대표전화: 02-2610-1700 | 이메일: semiconductor@dongyang.ac.kr</p>
+        <p style="margin-top:20px; font-size:0.8rem; opacity:0.5">© 2024 Dongyang Mirae University. All rights reserved.</p>
+    </div>
+</footer>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 GourmetSpot. All Rights Reserved.</p>
-        </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="main.js"></script>
 </body>
 </html>
